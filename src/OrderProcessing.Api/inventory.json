@@ -1,0 +1,8 @@
+{
+  "Items": [
+    { "productId": "PROD-001", "name": "Widget A", "stockAvailable": 100, "price": 9.99 },
+    { "productId": "PROD-002", "name": "Widget B", "stockAvailable": 50,  "price": 24.99 },
+    { "productId": "PROD-003", "name": "Widget C", "stockAvailable": 0,   "price": 4.99 },
+    { "productId": "PROD-004", "name": "Gadget X", "stockAvailable": 200, "price": 49.99 }
+  ]
+}
